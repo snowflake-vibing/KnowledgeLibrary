@@ -8,13 +8,16 @@ Repository lưu trữ toàn bộ tài liệu học tập, đề cương ôn thi 
 > Dành riêng cho kỳ thi **Ghi code trực tiếp trang web sử dụng HTML + CSS + JavaScript + jQuery**:
 
 👉 **Xem ngay:** **[`take-note.md`](./take-note.md)** *(Tài liệu tổng hợp kiến thức & code mẫu)*, **[`take-note-2.md`](./take-note-2.md)** *(Giải chi tiết đề thi HK1 2019-2020 & 2024-2025)*, **[`De_Cuong_On_Thi_Giua_Ky.md`](./De_Cuong_On_Thi_Giua_Ky.md)** và **[`doc/Huong_Dan_On_Thi_Giua_Ky_Thuc_Chien.md`](./doc/Huong_Dan_On_Thi_Giua_Ky_Thuc_Chien.md)**  
-
-## 🏥 Đồ Án Thực Hành MedSi (IS207)
-- **[Giải Thích Chi Tiết Phân Hệ User Profile (`MedSi_User_Profile_Chi_Tiet.md`)](./MedSi_User_Profile_Chi_Tiet.md)**: Phân tích đầy đủ CSDL Schema v1.2 (`patient_profiles`, `patient_consents`, `audit_logs`), 8 API endpoints & RBAC, luồng E15 (< 16 tuổi & consent), chính sách xóa 3 kịch bản E17 (`EX-PRF-06` / xóa mềm / xóa cứng), Data Masking `BR-AUTH-14`, `makePatientSnapshot`, React UI & hướng dẫn test tay.
 Bao gồm:
 - **Khung template code mẫu** sẵn sàng vào phòng thi.
 - **4 Dạng bài tập code kinh điển nhất tại UIT** (Form Validation Regex, Thực đơn tính tiền đêm +10%, Giỏ hàng động tự tính tiền khi đổi số lượng & xóa dòng, Đồng hồ hệ thống & Chọn món theo bàn).
 - **Checklist 5 sai lầm phổ biến** khiến sinh viên mất điểm đáng tiếc (quên `e.preventDefault()`, lỗi cộng chuỗi thay vì số, DOM chưa load xong, nút xóa sinh động không nhận click).
+
+---
+
+## 🏥 Đồ Án Thực Hành MedSi (IS207)
+- **[Giải Thích Chi Tiết Phân Hệ User Profile (`MedSi_User_Profile_Chi_Tiet.md`)](./MedSi_User_Profile_Chi_Tiet.md)**: Phân tích đầy đủ CSDL Schema v1.2 (`patient_profiles`, `patient_consents`, `audit_logs`), 8 API endpoints & RBAC, luồng E15 (< 16 tuổi & consent), chính sách xóa 3 kịch bản E17 (`EX-PRF-06` / xóa mềm / xóa cứng), Data Masking `BR-AUTH-14`, `makePatientSnapshot`, React UI & link thẳng từng dòng code `Main-Project-IS207`.
+- **[Kịch Bản Thuyết Trình & Demo Trực Tiếp User Profile (`script.md`)](./script.md)**: Kịch bản nói (~5–6 phút), thao tác màn hình từng bước cho **E15 & E17**, danh sách tài khoản test live + dự phòng, dữ liệu mẫu copy-paste, bộ Q&A 10 giây và cách xử lý sự cố demo.
 
 ---
 
